@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small custom styles to match sample look */
+body { @apply bg-white text-gray-900; }
